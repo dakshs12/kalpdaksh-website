@@ -298,7 +298,7 @@ export default function Home() {
                   Systematic daily cotton market reports and rate updates, shared
                   with clients on{" "}
                   <a
-                    href="https://walink.me/6coh00"
+                    href="https://wa.me/919203825265?text=Hi!"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#1f2a44] font-medium underline underline-offset-4 decoration-[#b08d57] hover:text-[#b08d57] transition-colors"
@@ -430,7 +430,7 @@ export default function Home() {
 
                 {/* WhatsApp */}
                 <a
-                  href="https://walink.me/6coh00"
+                  href="https://wa.me/919203825265?text=Hi!"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group flex items-center justify-between gap-4 p-4 sm:p-6 rounded-xl bg-[#fdfbf7] border border-[#b08d57]/25 hover:border-[#16a34a]/60 hover:shadow-md transition-all"
@@ -512,7 +512,7 @@ export default function Home() {
               </p>
               <div className="flex items-center gap-3">
                 <a
-                  href="https://walink.me/6coh00"
+                  href="https://wa.me/919203825265?text=Hi!"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="WhatsApp Direct Desk"
@@ -596,7 +596,7 @@ export default function Home() {
                     +91 92038 25265
                   </a>
                   <a
-                    href="https://walink.me/6coh00"
+                    href="https://wa.me/919203825265?text=Hi!"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block text-[#4ade80] hover:text-[#86efac] transition-colors font-medium"
