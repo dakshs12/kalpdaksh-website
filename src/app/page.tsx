@@ -14,6 +14,9 @@ export default function Home() {
       {/* ---------- Responsive Executive Navbar ---------- */}
       <Navbar />
 
+      {/* Hero background is a CSS background-image, so hint the browser to fetch it first (LCP element) */}
+      <link rel="preload" as="image" href="/assets/hero.webp" fetchPriority="high" />
+
       <main id="top" className="flex-1 w-full">
         {/* ---------- Full-Viewport Hero ---------- */}
         <section className="relative min-h-[80dvh] md:min-h-dvh flex items-center bg-[#11100e] overflow-hidden pt-24 pb-12 sm:pt-32 md:pt-36 md:pb-20">
@@ -21,7 +24,7 @@ export default function Home() {
           <div
             className="absolute inset-0 bg-cover bg-[center_right_30%] sm:bg-[center_right_20%] md:bg-[center_right_10%] lg:bg-[right_center]"
             style={{
-              backgroundImage: "url('/assets/hero.png')",
+              backgroundImage: "url('/assets/hero.webp')",
             }}
             aria-hidden="true"
           />
@@ -137,7 +140,7 @@ export default function Home() {
           <div
             className="heritage-bg absolute inset-[-20%_0] bg-cover bg-center will-change-transform opacity-35"
             style={{
-              backgroundImage: "url('/assets/heritage.jpg')",
+              backgroundImage: "url('/assets/heritage.webp')",
             }}
             aria-hidden="true"
           />
@@ -226,7 +229,7 @@ export default function Home() {
             <div
               className="origin-bg-image absolute inset-0 w-full h-full bg-cover bg-center will-change-transform"
               style={{
-                backgroundImage: "url('/assets/mp_handshake.png')",
+                backgroundImage: "url('/assets/mp_handshake.webp')",
               }}
             />
             {/* Dark overlay fading from 0 to about 0.8 opacity on desktop */}

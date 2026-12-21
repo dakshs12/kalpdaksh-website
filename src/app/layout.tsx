@@ -15,10 +15,37 @@ const inter = Inter({
   display: "swap",
 });
 
+const title = "Kalpdaksh Commotrade Pvt Ltd · Cotton Brokerage, Indore";
+const description =
+  "Kalpdaksh Commotrade Pvt Ltd is a cotton brokerage and commission house in Indore, Madhya Pradesh, sourcing cotton for India's leading mills and serving trade partners overseas.";
+
 export const metadata: Metadata = {
-  title: "Kalpdaksh Commotrade Pvt Ltd · Cotton Brokerage, Indore",
-  description:
-    "Kalpdaksh Commotrade Pvt Ltd is a cotton brokerage and commission house in Indore, Madhya Pradesh, sourcing cotton for India's leading mills and serving trade partners overseas.",
+  metadataBase: new URL("https://kalpdaksh.com"),
+  title,
+  description,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title,
+    description,
+    type: "website",
+    siteName: "Kalpdaksh Commotrade Pvt Ltd",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Cotton bales stacked at a ginning yard at sunset",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/og-image.jpg"],
+  },
 };
 
 export default function RootLayout({
