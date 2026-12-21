@@ -634,6 +634,17 @@ export default function Home() {
               Cotton Brokerage &amp; Commission &middot; Indore, India
             </p>
           </div>
+
+          {/* Statutory identifiers */}
+          <div className="border-t border-[#f6f1e8]/12 py-3 sm:py-4 text-[10px] sm:text-[11px] text-[#f6f1e8]/55 tracking-[0.08em] uppercase text-center sm:text-left">
+            <p className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-1 sm:gap-x-4">
+              <span>CIN: U51909MP2020PTC053371</span>
+              <span className="hidden sm:inline text-[#f6f1e8]/25" aria-hidden="true">|</span>
+              <span>GSTIN: 23AAICK3895N1ZW</span>
+              <span className="hidden sm:inline text-[#f6f1e8]/25" aria-hidden="true">|</span>
+              <span>IEC: AAICK3895N</span>
+            </p>
+          </div>
         </div>
       </footer>
     </div>
