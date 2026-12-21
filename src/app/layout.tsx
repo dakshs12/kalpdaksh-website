@@ -38,6 +38,7 @@ const structuredData = {
     streetAddress: "103, Silver Sanchora Castle, RNT Marg",
     addressLocality: "Indore",
     addressRegion: "Madhya Pradesh",
+    postalCode: "452001",
     addressCountry: "IN",
   },
   areaServed: { "@type": "Country", name: "India" },
