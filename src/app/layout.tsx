@@ -20,7 +20,7 @@ const description =
   "Kalpdaksh Commotrade Pvt Ltd is a cotton brokerage and commission house in Indore, Madhya Pradesh, sourcing cotton for India's leading mills and serving trade partners overseas.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://kalpdaksh.com"),
+  metadataBase: new URL("https://www.kalpdaksh.com"),
   title,
   description,
   alternates: {
